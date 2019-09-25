@@ -24,9 +24,13 @@ Se transformará el problema de empaquetamiento o recortes en un problema de bú
 - Calcular la complejidad del algoritmo
 
 ### Marco Teórico
-Problema de búsqueda: 
+Problema de búsqueda: Si un problema se puede definir como un espacio de estados, entonces se puede resolver aplicando las técnicas conocidas como backtraking y fuerza bruta. El espacio de estados está compuesto por tres tipos de estados: el estado inicial, los legales o soluciones posibles, y el estado objetivo que es el estado final. . Para hallar la solución de dichos estados es aplicar las técnicas de búsqueda que son fuerza bruta y backtraking. 
 
-Problema Divide y Vencerás: 
+Fuerza Bruta: Esta es una de las técnicas aplicadas para resolver problemas en espacios de búsqueda. Fuerza Bruta prueba todas las opciones posibles para resolver el problema y aquí se mide la fuerza de la computadora. Se recomienda utilizar en problemas de menor escala porque se basa en probar todas las posibles opciones para resolver el problema. Por ello, si se aplica en un problema de una escala mayor, como probará todas las opciones para resolver el problema su compljidad en su peor caso aumentará. 
+
+BackTraking: Es una técnica utilizada para resolver problemas que requieren un espacio de búsqueda. Esta técnica utiliza los legales para verificar si el estado es posible, y en caso sea continua recursivamente para ver si por ese estado se puede llegar al estado objetivo. En caso se llegue a un estado en el que no se llegará a la solución, regresa al estado anterior para probar siguiente estado. Se recomienda utilizar mayormente en problemas de mayor escala porque se basa en la recursividad para resolver el problema. Por ello, si se aplica en un problema de una escala menor o muy pequeña, por la recursividad hará que la complejidad del problema en su peor caso aumente. 
+
+Problema Divide y Vencerás: Si un problema al divdirlo, los sub-problemas son iguales al problema inicial; entonces el problema inicial puede resolverse al resolver los sub-problemas. Para poder realizar esto, los sub-problemas deben ser resueltos de forma recursiva y luego combinarlos para poder resolver el problema inicial planteado.
 
 ### Análisis de complejidad
 - Algoritmo Galván:
