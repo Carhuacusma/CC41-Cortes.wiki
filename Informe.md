@@ -33,6 +33,7 @@ BackTraking: Es una técnica utilizada para resolver problemas que requieren un 
 Problema Divide y Vencerás: Si un problema al divdirlo, los sub-problemas son iguales al problema inicial; entonces el problema inicial puede resolverse al resolver los sub-problemas. Para poder realizar esto, los sub-problemas deben ser resueltos de forma recursiva y luego combinarlos para poder resolver el problema inicial planteado.
 
 ### Análisis de complejidad
+La complejidad algorítmica sirve para ver la eficiencia del algoritmo en diferentes casos. Para el proyecto, se calculará la complejidad algorítmica para el peor caso, conocida como la notación Big O.
 - Algoritmo Galván:
 - Algoritmo Dante:
-- Algoritmo Natalia: 
+- Algoritmo Natalia: O(m*n) //Falta todavia
