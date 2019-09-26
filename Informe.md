@@ -36,4 +36,4 @@ Problema Divide y Vencerás: Si un problema al divdirlo, los sub-problemas son i
 La complejidad algorítmica sirve para ver la eficiencia del algoritmo en diferentes casos. Para el proyecto, se calculará la complejidad algorítmica para el peor caso, conocida como la notación Big O.
 - Algoritmo Galván:
 - Algoritmo Dante:
-- Algoritmo Natalia: O(m*n) //Falta todavia
+- Algoritmo Natalia: O(c(l*a))
